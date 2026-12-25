@@ -9,11 +9,11 @@ I'm a Cybersecurity Master's student at [Universidade do Minho](https://www.umin
 
 Alongside my Master's, I build and run the website and tech infrastructure for [Cantinho de Rio Caldo](https://www.cantinhoderiocaldo.com/), a holiday rental in Gerês.
 
-### 🛠️ Things I've built<br><img src="assets/line.svg" width="100%" height="4" alt="">
+### <img src="assets/section/built.svg" width="22" height="22" align="absmiddle" alt=""> Things I've built<br><img src="assets/line.svg" width="100%" height="4" alt="">
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td>
       <h4><a href="https://github.com/dnigamer/CampusPass">CampusPass</a></h4>
       <p>Access control for university campuses, with ESP32 devices, a Spring Boot backend, a React frontend and an Android app that uses NFC. It was a team project, and there's a <a href="https://campuspass.eu.org/">live site</a>.</p>
       <img src="assets/mini/esp32.svg" height="28" alt="ESP32" title="ESP32">
@@ -24,7 +24,9 @@ Alongside my Master's, I build and run the website and tech infrastructure for [
       <img src="assets/mini/mqtt.svg" height="28" alt="MQTT" title="MQTT">
       <img src="assets/mini/docker.svg" height="28" alt="Docker" title="Docker">
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td>
       <h4><a href="https://github.com/dnigamer/nsmb2-fast-relay">nsmb2-fast-relay</a></h4>
       <p>A relay server for playing New Super Mario Bros. 2 co-op over the internet on real 3DS consoles. It stops one lost Wi-Fi packet from holding up the rest of the game.</p>
       <img src="assets/mini/cpp.svg" height="28" alt="C++" title="C++">
@@ -32,12 +34,14 @@ Alongside my Master's, I build and run the website and tech infrastructure for [
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td>
       <h4><a href="https://github.com/dnigamer/TeraboxUploaderCLI">TeraboxUploaderCLI</a></h4>
       <p>Uploads files to Terabox from the terminal, on Linux or Windows. This is my most-starred project.</p>
       <img src="assets/mini/python.svg" height="28" alt="Python" title="Python">
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td>
       <h4><a href="https://github.com/dnigamer/fleetvision">FleetVision</a></h4>
       <p>Counts people waiting at bus stops from camera footage. It was a university group project with Braga's public transport company, TUB.</p>
       <img src="assets/mini/python.svg" height="28" alt="Python" title="Python">
@@ -48,13 +52,15 @@ Alongside my Master's, I build and run the website and tech infrastructure for [
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td>
       <h4><a href="https://github.com/dnigamer/export-spotify">export-spotify</a></h4>
       <p>Exports Spotify playlists, Liked Songs and Daily Mixes to text, JSON or spotDL files.</p>
       <img src="assets/mini/python.svg" height="28" alt="Python" title="Python">
       <img src="assets/mini/spotify.svg" height="28" alt="Spotify" title="Spotify">
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td>
       <h4><a href="https://github.com/dnigamer/AdaptiveVolumeControl">AdaptiveVolumeControl</a></h4>
       <p>An Android app that adjusts the media volume to match the noise around you.</p>
       <img src="assets/mini/java.svg" height="28" alt="Java" title="Java">
@@ -63,7 +69,7 @@ Alongside my Master's, I build and run the website and tech infrastructure for [
   </tr>
 </table>
 
-### 🧰 What I work with<br><img src="assets/line.svg" width="100%" height="4" alt="">
+### <img src="assets/section/stack.svg" width="22" height="22" align="absmiddle" alt=""> What I work with<br><img src="assets/line.svg" width="100%" height="4" alt="">
 
 **Languages**
 
@@ -110,7 +116,7 @@ Alongside my Master's, I build and run the website and tech infrastructure for [
   <img src="assets/tech/openwrt.svg" height="68" alt="OpenWrt" title="OpenWrt">
 </p>
 
-### 📬 Get in touch<br><img src="assets/line.svg" width="100%" height="4" alt="">
+### <img src="assets/section/contact.svg" width="22" height="22" align="absmiddle" alt=""> Get in touch<br><img src="assets/line.svg" width="100%" height="4" alt="">
 
 My portfolio and blog are on my website, and you can also reach me on any of these:
 
