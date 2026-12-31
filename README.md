@@ -9,43 +9,43 @@ Alongside my Master's, I build and run the website and tech infrastructure for [
 <table>
   <tr>
     <td>
-      <h4><a href="https://github.com/dnigamer/CampusPass">CampusPass</a></h4>
-      <p>Access control for university campuses, with ESP32 devices, a Spring Boot backend, a React frontend and an Android app that uses NFC. It was a team project, and there's a <a href="https://campuspass.eu.org/">live site</a>.</p>
+      <strong><a href="https://github.com/dnigamer/CampusPass">CampusPass</a></strong><br>
+      Access control for university campuses, with ESP32 devices, a Spring Boot backend, a React frontend and an Android app that uses NFC. It was a team project, and there's a <a href="https://campuspass.eu.org/">live site</a>.<br>
       <code>ESP32</code> <code>C++</code> <code>Spring Boot</code> <code>React</code> <code>Android</code> <code>MQTT</code> <code>Docker</code>
     </td>
   </tr>
   <tr>
     <td>
-      <h4><a href="https://github.com/dnigamer/nsmb2-fast-relay">nsmb2-fast-relay</a></h4>
-      <p>A relay server for playing New Super Mario Bros. 2 co-op over the internet on real 3DS consoles. It stops one lost Wi-Fi packet from holding up the rest of the game.</p>
+      <strong><a href="https://github.com/dnigamer/nsmb2-fast-relay">nsmb2-fast-relay</a></strong><br>
+      A relay server for playing New Super Mario Bros. 2 co-op over the internet on real 3DS consoles. It stops one lost Wi-Fi packet from holding up the rest of the game.<br>
       <code>C++</code> <code>Docker</code>
     </td>
   </tr>
   <tr>
     <td>
-      <h4><a href="https://github.com/dnigamer/TeraboxUploaderCLI">TeraboxUploaderCLI</a></h4>
-      <p>Uploads files to Terabox from the terminal, on Linux or Windows. This is my most-starred project.</p>
+      <strong><a href="https://github.com/dnigamer/TeraboxUploaderCLI">TeraboxUploaderCLI</a></strong><br>
+      Uploads files to Terabox from the terminal, on Linux or Windows. This is my most-starred project.<br>
       <code>Python</code>
     </td>
   </tr>
   <tr>
     <td>
-      <h4><a href="https://github.com/dnigamer/fleetvision">FleetVision</a></h4>
-      <p>Counts people waiting at bus stops from camera footage. It was a university group project with Braga's public transport company, TUB.</p>
+      <strong><a href="https://github.com/dnigamer/fleetvision">FleetVision</a></strong><br>
+      Counts people waiting at bus stops from camera footage. It was a university group project with Braga's public transport company, TUB.<br>
       <code>Python</code> <code>OpenCV</code> <code>FastAPI</code> <code>PHP</code> <code>MySQL</code>
     </td>
   </tr>
   <tr>
     <td>
-      <h4><a href="https://github.com/dnigamer/export-spotify">export-spotify</a></h4>
-      <p>Exports Spotify playlists, Liked Songs and Daily Mixes to text, JSON or spotDL files.</p>
+      <strong><a href="https://github.com/dnigamer/export-spotify">export-spotify</a></strong><br>
+      Exports Spotify playlists, Liked Songs and Daily Mixes to text, JSON or spotDL files.<br>
       <code>Python</code> <code>Spotify</code>
     </td>
   </tr>
   <tr>
     <td>
-      <h4><a href="https://github.com/dnigamer/AdaptiveVolumeControl">AdaptiveVolumeControl</a></h4>
-      <p>An Android app that adjusts the media volume to match the noise around you.</p>
+      <strong><a href="https://github.com/dnigamer/AdaptiveVolumeControl">AdaptiveVolumeControl</a></strong><br>
+      An Android app that adjusts the media volume to match the noise around you.<br>
       <code>Java</code> <code>Android</code>
     </td>
   </tr>
